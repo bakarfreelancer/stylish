@@ -1,0 +1,22 @@
+.
+├── core
+│   ├── constants
+│   ├── theme
+│   └── utils
+├── features
+│   ├── auth
+│   │   ├── data
+│   │   ├── domain
+│   │   └── presentation
+│   ├── cart
+│   ├── checkout
+│   ├── orders
+│   ├── products
+│   └── profile
+├── main.dart
+├── shared
+│   ├── services
+│   └── widgets
+└── tree.txt
+
+18 directories, 2 files
