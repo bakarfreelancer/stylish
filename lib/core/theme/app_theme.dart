@@ -23,6 +23,7 @@ class AppTheme {
         fontWeight: FontWeight.bold,
         color: AppColors.heading,
       ),
+      bodySmall: TextStyle(fontSize: 10, color: AppColors.body),
       bodyMedium: TextStyle(fontSize: 14, color: AppColors.heading),
       bodyLarge: TextStyle(fontSize: 18, color: AppColors.heading),
     ),
@@ -54,5 +55,10 @@ class AppTheme {
   static const TextStyle bodyMediumSecondary = TextStyle(
     fontSize: 14,
     color: AppColors.body,
+  );
+  static const TextStyle headingLargeBold = TextStyle(
+    fontSize: 18,
+    color: AppColors.heading,
+    fontWeight: FontWeight.bold,
   );
 }

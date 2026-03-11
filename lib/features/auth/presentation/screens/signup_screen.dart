@@ -3,7 +3,7 @@ import 'package:stylish/core/constants/app_colors.dart';
 import 'package:stylish/core/constants/app_sizes.dart';
 import 'package:stylish/core/theme/app_theme.dart';
 import 'package:stylish/features/auth/presentation/screens/login_screen.dart';
-import 'package:stylish/features/splash/presentation/screens/widgets/icon_input.dart';
+import 'package:stylish/features/auth/presentation/widgets/icon_input.dart';
 
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});
