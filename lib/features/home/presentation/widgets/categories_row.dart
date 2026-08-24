@@ -8,8 +8,14 @@ class CategoriesRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 88,
+    return Container(
+      height: 110,
+      padding: EdgeInsets.symmetric(horizontal: 4, vertical: 8),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(10),
+      ),
+
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         physics: ClampingScrollPhysics(),

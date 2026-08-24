@@ -23,6 +23,16 @@ class AppTheme {
         fontWeight: FontWeight.bold,
         color: AppColors.heading,
       ),
+      headlineMedium: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.bold,
+        color: AppColors.heading,
+      ),
+      headlineSmall: TextStyle(
+        fontSize: 16,
+        fontWeight: FontWeight.bold,
+        color: AppColors.heading,
+      ),
       bodySmall: TextStyle(fontSize: 10, color: AppColors.body),
       bodyMedium: TextStyle(fontSize: 14, color: AppColors.heading),
       bodyLarge: TextStyle(fontSize: 18, color: AppColors.heading),
@@ -48,6 +58,15 @@ class AppTheme {
         ),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
         padding: EdgeInsets.all(18),
+      ),
+    ),
+
+    // Outlined Button
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: Colors.white,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
+        side: const BorderSide(color: Colors.white, width: 1.00),
       ),
     ),
   );

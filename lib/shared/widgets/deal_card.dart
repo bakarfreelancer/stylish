@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 
 class DealCard extends StatelessWidget {
-  const DealCard({super.key});
+  final Color color;
+
+  DealCard({super.key, Color? color}) : color = color ?? Color(0xFF4392F9);
 
   @override
   Widget build(BuildContext context) {
     return Card(
-      color: Color(0xFF4392F9),
+      color: color,
       child: Padding(
         padding: const EdgeInsets.all(12.0),
         child: Row(
@@ -23,8 +25,14 @@ class DealCard extends StatelessWidget {
                     ).textTheme.bodyLarge?.copyWith(color: Colors.white),
                   ),
                   ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    textColor: Colors.white,
+                    iconColor: Colors.white,
                     leading: Icon(Icons.alarm),
-                    title: Text("22h 55m 20s remaining"),
+                    title: Text(
+                      "22h 55m 20s remaining",
+                      style: TextStyle(fontSize: 14),
+                    ),
                   ),
                 ],
               ),
